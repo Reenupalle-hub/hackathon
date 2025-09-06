@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌿 EcoFinds - Official Marketplace 🌟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>🌿 EcoFinds 🌟</header>
+
+<nav>
+  <button class="nav-btn active" data-section="home">🏠 Home</button>
+  <button class="nav-btn" data-section="cart">🛒 Cart (<span id="cartCount">0</span>)</button>
+  <button class="nav-btn" data-section="wishlist">💖 Wishlist (<span id="wishlistCount">0</span>)</button>
+  <button class="nav-btn" data-section="orders">📦 Orders (<span id="ordersCount">0</span>)</button>
+  <button class="nav-btn" data-section="dashboard" id="dashboardBtn">👤 Dashboard</button>
+  <button class="nav-btn" id="logoutBtn" style="display:none;">🔒 Logout</button>
+</nav>
+
+<section id="home">
+  <input type="search" id="searchInput" placeholder="🔍 Search products...">
+  <div id="categoryBar"></div>
+  <div id="productGrid"></div>
+  <button id="loadMoreBtn">Load More ⬇️</button>
+</section>
+
+<section id="cart">
+  <h2>🛒 Your Cart</h2>
+  <div id="cartGrid"></div>
+  <p id="cartEmptyText">Your cart is empty 😢</p>
+  <button id="checkoutBtn" style="display:none;">✅ Checkout</button>
+</section>
+
+<section id="wishlist">
+  <h2>💖 Your Wishlist</h2>
+  <div id="wishlistGrid"></div>
+  <p id="wishlistEmptyText">Your wishlist is empty 😢</p>
+</section>
+
+<section id="orders">
+  <h2>📦 Previous Orders</h2>
+  <div id="ordersGrid"></div>
+  <p id="ordersEmptyText">You have no previous orders 😢</p>
+</section>
+
+<section id="dashboard">
+  <h2>👤 User Dashboard</h2>
+  <button id="addProductBtn">➕ Add New Product</button>
+  <div id="dashboardGrid"></div>
+</section>
+
+<!-- Product Modal -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-content">
+    <h2 id="modalTitle"></h2>
+    <img id="modalImage" src="" style="width:100%;max-height:300px;object-fit:cover;margin-bottom:10px;">
+    <p id="modalCategory"></p>
+    <p id="modalDesc"></p>
+    <p id="modalPrice"></p>
+    <button id="addToCartBtn">🛒 Add to Cart</button>
+    <button id="addToWishlistBtn">💖 Add to Wishlist</button>
+    <button id="closeModalBtn">❌ Close</button>
+  </div>
+</div>
+
+<!-- Login Modal -->
+<div class="modal-overlay" id="loginOverlay">
+  <div class="modal-content">
+    <h2>🔑 Login / Signup</h2>
+    <input type="email" id="emailInput" placeholder="📧 Email">
+    <input type="text" id="usernameInput" placeholder="👤 Username">
+    <input type="password" id="passwordInput" placeholder="🔒 Password">
+    <button id="loginBtn">Login / Signup</button>
+  </div>
+</div>
+
+<!-- Add Product Modal -->
+<div class="modal-overlay" id="productOverlay">
+  <div class="modal-content">
+    <h2>➕ Add New Product</h2>
+    <input type="text" id="newTitle" placeholder="Title">
+    <textarea id="newDesc" placeholder="Description" style="width:100%;height:60px;"></textarea>
+    <input type="number" id="newPrice" placeholder="Price">
+    <input type="text" id="newImage" placeholder="Image URL">
+    <select id="newCategory"></select>
+    <button id="submitProduct">Add Product ✅</button>
+    <button id="closeProductOverlay">Cancel ❌</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

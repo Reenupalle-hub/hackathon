@@ -1,0 +1,26 @@
+body { font-family: "Segoe UI", sans-serif; margin:0; padding:0; background:#f2f8ff; color:#1a2b4c; }
+header { background:#1a73e8; color:#fff; padding:1rem; font-size:2rem; font-weight:bold; text-align:center; position:sticky; top:0; z-index:100; }
+nav { display:flex; justify-content:center; gap:12px; background:#e3f0ff; padding:10px; }
+nav button { padding:8px 18px; border:none; border-radius:25px; background:#fff; color:#1a73e8; font-weight:600; cursor:pointer; transition:0.3s; }
+nav button.active, nav button:hover { background:#1a73e8; color:#fff; }
+section { display:none; max-width:1200px; margin:auto; padding:1rem; }
+#home { display:block; }
+#productGrid, #cartGrid, #wishlistGrid, #ordersGrid, #dashboardGrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:1rem; margin-bottom:2rem; }
+.product-card { background:#fff; border-radius:12px; box-shadow:0 3px 8px rgba(26,115,232,0.25); overflow:hidden; cursor:pointer; display:flex; flex-direction:column; transition:0.2s; }
+.product-card:hover { transform:translateY(-5px); box-shadow:0 8px 15px rgba(26,115,232,0.5); }
+.product-image { width:100%; height:180px; object-fit:cover; border-bottom:3px solid #1a73e8; }
+.product-info { padding:12px; flex-grow:1; display:flex; flex-direction:column; justify-content:space-between; }
+.product-title { font-weight:700; font-size:1.1rem; margin-bottom:4px; }
+.product-desc { font-size:0.85rem; color:#2a3d66; margin-bottom:8px; flex-grow:1; }
+.product-meta { display:flex; justify-content:space-between; align-items:center; font-weight:700; color:#1a2b4c; }
+.category-badge { background:#e3f0ff; padding:2px 8px; border-radius:12px; font-size:0.75rem; }
+button.small-btn { padding:4px 8px; font-size:0.85rem; border:none; border-radius:12px; background:#1a73e8; color:#fff; cursor:pointer; margin-top:6px; }
+button.small-btn:hover { background:#155bb5; }
+input, select, textarea { padding:6px 10px; border-radius:6px; border:1px solid #1a73e8; margin-bottom:10px; width:100%; max-width:400px; }
+.modal-overlay { position:fixed; inset:0; background:rgba(26,115,232,0.25); display:none; justify-content:center; align-items:center; z-index:200; }
+.modal-content { background:#fff; padding:20px; border-radius:12px; max-width:600px; width:100%; max-height:90vh; overflow:auto; }
+.flex-row { display:flex; gap:10px; flex-wrap:wrap; }
+.dashboard-section { border:1px solid #1a73e8; border-radius:8px; padding:10px; background:#f2f8ff; }
+#categoryBar { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+#categoryBar button { background:#fff; color:#1a73e8; font-weight:600; }
+#categoryBar button.active, #categoryBar button:hover { background:#1a73e8; color:#fff; }
